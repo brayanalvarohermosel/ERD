@@ -1,0 +1,6 @@
+Informe de Conclusiones:
+1. El gráfico de barras muestra la comparación entre las categorías.
+2. El gráfico de líneas indica la tendencia a lo largo del tiempo.
+3. El gráfico de sectores revela la distribución porcentual de las categorías.
+4. El diagrama de cajas ayuda a identificar la variabilidad y los valores atípicos.
+5. El gráfico de dispersión muestra la relación entre dos variables.
